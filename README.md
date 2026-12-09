@@ -6,4 +6,4 @@ Backend software engineer working across infrastructure and DevOps with Java, Sp
 
 | Project | Contribution | PR |
 | --- | --- | --- |
-| [IeumOffice](https://github.com/pblsketch/ieumoffice) ★1k | Fixed mind map topics losing their fill color on copy-paste (editor + XMind engine), with regression tests | [#839](https://github.com/pblsketch/ieumoffice/pull/839) |
+| [IeumOffice](https://github.com/pblsketch/ieumoffice) ![stars](https://img.shields.io/github/stars/pblsketch/ieumoffice?style=flat&label=stars) | Fixed mind map topics losing their fill color on copy-paste (editor + XMind engine), with regression tests | [#839](https://github.com/pblsketch/ieumoffice/pull/839) |
