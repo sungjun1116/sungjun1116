@@ -1,8 +1,8 @@
-### Hi, I'm Sungjun Hwang 👋
+### Hi, I'm Sungjun Hwang
 
-Software engineer who enjoys tracking down bugs and fixing them in open source.
+Backend software engineer working across infrastructure and DevOps with Java, Spring, Linux and CI/CD, and contributing to open source.
 
-### 🌱 Open Source Contributions
+### Open Source Contributions
 
 | Project | Contribution | PR |
 | --- | --- | --- |
