@@ -1,4 +1,4 @@
-### Hi, I'm Sungjun Hwang
+### Who am I?
 
 Backend software engineer working across infrastructure and DevOps with Java, Spring, Linux and CI/CD, and contributing to open source.
 
